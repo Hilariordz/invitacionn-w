@@ -12,7 +12,7 @@ const locationsData = [
   {
     type: "Discurso Publico",
     place: "Palapa Los Generales",
-    time: "16:30 PM",
+    time: "17:00 PM",
     address: "Ramos Arizpe,Coahuila",
     mapUrl: "https://maps.app.goo.gl/REeBkLC7BxDnR4Ao6"
   },
