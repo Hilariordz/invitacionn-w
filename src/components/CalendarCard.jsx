@@ -6,12 +6,11 @@ export default function CalendarCard({
   day = 28,
   year = 2026,
   title = "Boda Wendy & Nicolas",
-  location = "Palapa Los Generales",
+  location = "Palapa Los Generales, 25903 Ramos Arizpe, Coahuila",
   details = "¡Te esperamos para celebrar nuestra boda!",
-  mapUrl = "https://maps.app.goo.gl/REeBkLC7BxDnR4Ao6"
+  mapUrl = "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
 }) {
-  // Se reactiva cuando sea necesario mostrar los días de la semana.
-  // const weekDays = ["L", "M", "M", "J", "V", "S", "D"];
+  
   const monthNames = [
     "enero",
     "febrero",
@@ -65,7 +64,7 @@ export default function CalendarCard({
             {month}
           </h3>
 
-          {/* Encabezados de los días ocultos temporalmente por compatibilidad. */}
+          {}
 
           <div className="grid grid-cols-7 gap-1 sm:gap-2 items-center">
             {calendarDays.map((calendarDay, index) => {

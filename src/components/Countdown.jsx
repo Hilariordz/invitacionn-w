@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
 export default function Countdown({
-  targetDate = "2026-11-28T00:00:00",
+  targetDate = "2026-11-28T15:00:00",
   bgImage = "/imgcont.jpg"
 }) {
   const [timeLeft, setTimeLeft] = useState({
