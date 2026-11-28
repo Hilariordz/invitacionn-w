@@ -7,21 +7,21 @@ const locationsData = [
     place: "Palapa Los Generales",
     time: "15:00 PM",
     address: "25903 Ramos Arizpe, Coahuila",
-    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
+    mapUrl: "https://maps.app.goo.gl/eEAbMZxLgtBfso6H7"
   },
   {
     type: "Discurso Publico",
     place: "Palapa Los Generales",
     time: "17:00 PM",
     address: "25903 Ramos Arizpe, Coahuila",
-    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
+    mapUrl: "https://maps.app.goo.gl/eEAbMZxLgtBfso6H7"
   },
   {
     type: "Recepción",
     place: "Palapa Los Generales",
     time: "18:00 PM",
     address: "25903 Ramos Arizpe, Coahuila",
-    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
+    mapUrl: "https://maps.app.goo.gl/eEAbMZxLgtBfso6H7"
   }
 ];
 
