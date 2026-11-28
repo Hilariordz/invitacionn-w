@@ -6,22 +6,22 @@ const locationsData = [
     type: "Boda Civil",
     place: "Palapa Los Generales",
     time: "15:00 PM",
-    address: "Ramos Arizpe,Coahuila",
-    mapUrl: "https://maps.app.goo.gl/REeBkLC7BxDnR4Ao6"
+    address: "25903 Ramos Arizpe, Coahuila",
+    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
   },
   {
     type: "Discurso Publico",
     place: "Palapa Los Generales",
     time: "17:00 PM",
-    address: "Ramos Arizpe,Coahuila",
-    mapUrl: "https://maps.app.goo.gl/REeBkLC7BxDnR4Ao6"
+    address: "25903 Ramos Arizpe, Coahuila",
+    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
   },
   {
     type: "Recepción",
     place: "Palapa Los Generales",
     time: "18:00 PM",
-    address: "Ramos Arizpe,Coahuila",
-    mapUrl: "https://maps.app.goo.gl/REeBkLC7BxDnR4Ao6"
+    address: "25903 Ramos Arizpe, Coahuila",
+    mapUrl: "https://maps.app.goo.gl/TPZgefANyw9PdD1t8"
   }
 ];
 
