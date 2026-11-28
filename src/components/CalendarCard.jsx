@@ -38,7 +38,7 @@ export default function CalendarCard({
   const title = "Boda Wendy & Nicolas";
   const location = "Palapa Los Generales, 25903 Ramos Arizpe, Coahuila";
   const details = "¡Te esperamos para celebrar nuestra boda!";
-  const mapUrl = "https://maps.app.goo.gl/jxdHmeB1mp5dnGCi9";
+  const mapUrl = "https://maps.app.goo.gl/eEAbMZxLgtBfso6H7";
   const pad = (value) => String(value).padStart(2, "0");
   const eventDate = `${year}${pad(monthIndex + 1)}${pad(day)}`;
   const nextDay = new Date(year, monthIndex, day + 1);
