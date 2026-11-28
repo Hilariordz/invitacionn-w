@@ -41,7 +41,7 @@ export default function App() {
       />
       <CalendarCard />
       <Phrase />
-      <Countdown targetDate="2026-11-28T00:00:00" />
+      <Countdown targetDate="2026-11-28T15:00:00" />
       <Locations />
       <DressCode />
       <Rsvp phoneNumbers={["5218445032212", "525562336719"]} />
